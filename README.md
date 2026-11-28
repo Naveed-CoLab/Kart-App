@@ -36,6 +36,8 @@
 
 It works with Kart's own chat agent, and with the agent you already use: Claude Desktop, Claude.ai, ChatGPT, Cursor or any MCP client.
 
+> **Try it in two minutes:** open the [live demo](https://kart-app-cmez.onrender.com), or connect the agent you already use through [Kart's MCP server](#any-ai-agent-can-shop-through-kart). If Kart is useful to you, a ⭐ helps other people find it.
+
 <p align="center">
   <img src="docs/images/outcomes.png" alt="Three purchases, three outcomes: $17.95 socks bought on their own, $44.99 earbuds waiting for the shopper's OK, $89.95 shoes blocked with no money moved" width="100%">
 </p>

@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Kart does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not post keys, tokens or PayPal details here.
+        Security problems go through [SECURITY.md](https://github.com/Naveed-CoLab/Kart-App/blob/main/SECURITY.md), not a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Kart chat agent
+        - MCP server (Claude Desktop, ChatGPT, Cursor or another client)
+        - Checkout or PayPal
+        - Insights (AG Studio)
+        - Store pages
+        - Setup or deploy
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: e.g. v1.0.0, or a commit hash
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove any keys or personal data first.
+      render: shell
